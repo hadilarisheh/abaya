@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="author" content="Hadil Arisheh" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Your shopping bag with sizes, quantities and totals." />
+<title>Your bag | Abaya Line</title>
+<link rel="stylesheet" type="text/css" href="css/jquery-ui.css" />
+<link rel="stylesheet" type="text/css" href="css/style4.css" />
+<script type="text/javascript" src="scripts/jquery.js"></script>
+<script type="text/javascript" src="scripts/jquery-ui.js"></script>
+<script type="text/javascript" src="scripts/bag.js"></script>
+<script type="text/javascript" src="scripts/site-ui.js"></script>
+</head>
+<body>
+<div id="page">
+<p class="skip"><a href="#main-content">Skip to main content</a></p>
+<div id="announce"><p>Made in Calgary <span class="star">&#10022;</span> Free delivery in Calgary on orders over CAD 200 <span class="star">&#10022;</span> Easy 14-day returns (sample policy)</p></div>
+<div id="header">
+<p id="site-name"><a href="index.html"><span class="brand-name">Abaya Line</span></a> <span class="tagline">Modest, simple and elegant abayas</span></p>
+<form id="site-search" action="collection.html" method="get">
+<p><label for="q" class="hidden-text">Search the collection</label>
+<input type="text" id="q" name="q" size="22" placeholder="Search abayas" />
+<input type="submit" value="Search" /></p>
+</form>
+<div id="navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="collection.html">Collection</a></li>
+<li><a href="about.html">About us</a></li>
+<li><a href="faq.html"><abbr title="Frequently asked questions">FAQ</abbr></a></li>
+<li><a href="contact.html">Contact</a></li>
+<li class="current"><a href="bag.html"><span class="bag-icon"></span><span class="hidden-text">Shopping bag, items:</span> <span id="bag-count">0</span></a></li>
+</ul>
+</div>
+</div>
+<div id="main-content">
+<h1>Your bag</h1>
+<p id="bag-empty">Your bag is empty. <a href="collection.html">Browse the collection</a>.</p>
+<div id="bag-full">
+<table id="bag-table">
+<caption>Items in your bag</caption>
+<thead>
+<tr><th scope="col">Item</th><th scope="col">Size</th><th scope="col">Price</th><th scope="col">Quantity</th><th scope="col">Total</th><th scope="col">Remove</th></tr>
+</thead>
+<tbody id="bag-rows"></tbody>
+</table>
+<table id="bag-totals">
+<caption>Order summary (sample figures)</caption>
+<tbody>
+<tr><th scope="row">Subtotal</th><td id="t-sub"></td></tr>
+<tr><th scope="row">Delivery</th><td id="t-ship"></td></tr>
+<tr><th scope="row">GST (5%)</th><td id="t-tax"></td></tr>
+<tr><th scope="row">Total</th><td id="t-total"></td></tr>
+</tbody>
+</table>
+<p class="small" id="ship-note"></p>
+<p><span class="button button-outline">Checkout is not connected yet</span></p>
+</div>
+</div>
+<div id="footer">
+<div id="footer-cols">
+<div>
+<h2>Shop</h2>
+<ul>
+<li><a href="layla-open-abaya.html">Open abayas</a></li>
+<li><a href="classic-closed-abaya.html">Closed abayas</a></li>
+<li><a href="winter-cape-abaya.html">Winter capes</a></li>
+<li><a href="collection.html#size-guide">Size guide</a></li>
+</ul>
+</div>
+<div>
+<h2>Help</h2>
+<ul>
+<li><a href="faq.html">Delivery, returns and care</a></li>
+<li><a href="contact.html">Contact us</a></li>
+<li><a href="about.html">About us</a></li>
+</ul>
+</div>
+<div>
+<h2>Script credits</h2>
+<ul>
+<li>Slideshow adapted from <cite>JavaScript Carousel</cite> by Rahul C., MIT licence, <a href="https://github.com/rahuldotdev/js-carousel">github.com/rahuldotdev/js-carousel</a>, downloaded 10 December 2026.</li>
+<li>Libraries: <a href="https://jquery.com">jQuery</a> and <a href="https://jqueryui.com">jQuery UI</a> (OpenJS Foundation, MIT licence), local copies, downloaded 10 December 2026.</li>
+<li>Postal code check adapted from MDN Web Docs (Mozilla Contributors), public domain (CC0), <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation">Constraint validation guide</a>, retrieved 10 December 2026.</li>
+</ul>
+</div>
+</div>
+<address>Page author: <span class="author-name">Hadil Arisheh</span></address>
+<p>Last modified: <span class="date-modified">10 December 2026</span>. Design ideas inspired by online abaya shops. The star patterns and text are my own. Two scripts are adapted from the credited authors; the FAQ, search, filter, size helper, bag and jQuery scripts were written by Claude (AI assistant) at my request.</p>
+</div>
+</div>
+</body>
+</html>

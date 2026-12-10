@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="author" content="Hadil Arisheh" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Abaya designs and prices, with search and filters. Each design has its own page with sizes, care and a size guide." />
+<title>Collection | Abaya Line</title>
+<link rel="stylesheet" type="text/css" href="css/jquery-ui.css" />
+<link rel="stylesheet" type="text/css" href="css/style4.css" />
+<script type="text/javascript" src="scripts/jquery.js"></script>
+<script type="text/javascript" src="scripts/jquery-ui.js"></script>
+<script type="text/javascript" src="scripts/bag.js"></script>
+<script type="text/javascript" src="scripts/shop.js"></script>
+<script type="text/javascript" src="scripts/collection-ui.js"></script>
+<script type="text/javascript" src="scripts/site-ui.js"></script>
+</head>
+<body>
+<div id="page">
+<p class="skip"><a href="#main-content">Skip to main content</a></p>
+<div id="announce"><p>Made in Calgary <span class="star">&#10022;</span> Free delivery in Calgary on orders over CAD 200 <span class="star">&#10022;</span> Easy 14-day returns (sample policy)</p></div>
+<div id="header">
+<p id="site-name"><a href="index.html"><span class="brand-name">Abaya Line</span></a> <span class="tagline">Modest, simple and elegant abayas</span></p>
+<form id="site-search" action="collection.html" method="get">
+<p><label for="q" class="hidden-text">Search the collection</label>
+<input type="text" id="q" name="q" size="22" placeholder="Search abayas" />
+<input type="submit" value="Search" /></p>
+</form>
+<div id="navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li class="current"><a href="collection.html">Collection</a></li>
+<li><a href="about.html">About us</a></li>
+<li><a href="faq.html"><abbr title="Frequently asked questions">FAQ</abbr></a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="bag.html"><span class="bag-icon"></span><span class="hidden-text">Shopping bag, items:</span> <span id="bag-count">0</span></a></li>
+</ul>
+</div>
+</div>
+<div id="main-content">
+<h1>Collection</h1>
+<p>Choose a design to see its photos, sizes, care instructions and size guide. Not sure how to measure? See <a href="#size-guide">how to measure yourself</a>.</p>
+<form id="filter-form" action="collection.html" method="get">
+<div id="filter-bar">
+<div class="filter-group">
+<button type="button" class="filter-toggle">Product type <span class="plus">+</span></button>
+<div class="filter-panel">
+<p class="filter-title">Product type</p>
+<label><input type="checkbox" name="type" value="open" /> Open abayas</label>
+<label><input type="checkbox" name="type" value="closed" /> Closed abayas</label>
+<label><input type="checkbox" name="type" value="cape" /> Winter capes</label>
+</div>
+</div>
+<div class="filter-group">
+<button type="button" class="filter-toggle">Colour <span class="plus">+</span></button>
+<div class="filter-panel">
+<p class="filter-title">Colour</p>
+<label><input type="checkbox" name="colour" value="black" /> Black</label>
+<label><input type="checkbox" name="colour" value="sand" /> Sand</label>
+<label><input type="checkbox" name="colour" value="sage" /> Sage</label>
+<label><input type="checkbox" name="colour" value="navy" /> Navy</label>
+<label><input type="checkbox" name="colour" value="burgundy" /> Burgundy</label>
+</div>
+</div>
+<div class="filter-group">
+<button type="button" class="filter-toggle">Material <span class="plus">+</span></button>
+<div class="filter-panel">
+<p class="filter-title">Material</p>
+<label><input type="checkbox" name="material" value="crepe" /> Crepe</label>
+<label><input type="checkbox" name="material" value="nida" /> Nida</label>
+<label><input type="checkbox" name="material" value="lined-crepe" /> Lined crepe</label>
+</div>
+</div>
+<div class="filter-group">
+<button type="button" class="filter-toggle">Price range <span class="plus">+</span></button>
+<div class="filter-panel">
+<p class="filter-title">Price range</p>
+<div id="price-slider"></div><p id="price-output" class="small">CAD 100 to CAD 300</p><input type="hidden" id="price-min" name="price-min" value="100" /><input type="hidden" id="price-max" name="price-max" value="300" /></div>
+</div>
+<div class="filter-group filter-sort">
+<button type="button" class="filter-toggle">Sort order <span class="plus">+</span></button>
+<div class="filter-panel">
+<p class="filter-title">Sort order</p>
+<label><input type="radio" name="sort" value="default" checked="checked" /> Featured</label>
+<label><input type="radio" name="sort" value="low" /> Price: low to high</label>
+<label><input type="radio" name="sort" value="high" /> Price: high to low</label>
+<label><input type="radio" name="sort" value="name" /> Name: A to Z</label>
+</div>
+</div>
+<div class="filter-actions"><button type="button" id="filter-clear">Clear all</button></div>
+</div>
+</form>
+<p id="result-count" class="result-count"></p>
+<div id="designs">
+<h2 class="hidden-text">Designs</h2>
+<div class="products">
+<div class="product type-open colour-black colour-sand colour-sage material-crepe" id="layla-open-abaya">
+<p class="product-photo"><a href="layla-open-abaya.html"><img src="images/product-layla.png" width="300" height="400" alt="Placeholder for a photo of the Layla Open Abaya" /></a></p>
+<h3><a href="layla-open-abaya.html">Layla Open Abaya</a></h3>
+<p class="product-note">Open front, self-tie belt, flowing sleeves.</p>
+<p class="product-meta">Material: <span class="material">crepe</span>. Colours: black, sand, sage.</p>
+<p class="price">CAD 240.00</p>
+<p><a class="button button-outline" href="layla-open-abaya.html">View details and sizes</a></p>
+</div>
+<div class="product type-closed colour-black colour-navy material-nida" id="classic-closed-abaya">
+<p class="product-photo"><a href="classic-closed-abaya.html"><img src="images/product-classic.png" width="300" height="400" alt="Placeholder for a photo of the Classic Closed Abaya" /></a></p>
+<h3><a href="classic-closed-abaya.html">Classic Closed Abaya</a></h3>
+<p class="product-note">Simple closed front for everyday wear.</p>
+<p class="product-meta">Material: <span class="material">nida</span>. Colours: black, navy.</p>
+<p class="price">CAD 180.00</p>
+<p><a class="button button-outline" href="classic-closed-abaya.html">View details and sizes</a></p>
+</div>
+<div class="product type-cape colour-burgundy colour-black material-lined-crepe" id="winter-cape-abaya">
+<p class="product-photo"><a href="winter-cape-abaya.html"><img src="images/product-winter-cape.png" width="300" height="400" alt="Placeholder for a photo of the Winter Cape Abaya" /></a></p>
+<h3><a href="winter-cape-abaya.html">Winter Cape Abaya</a></h3>
+<p class="product-note">Warm lined cape, Winter Collection 2026.</p>
+<p class="product-meta">Material: <span class="material">lined crepe</span>. Colours: burgundy, black.</p>
+<p class="price">CAD 260.00</p>
+<p><a class="button button-outline" href="winter-cape-abaya.html">View details and sizes</a></p>
+</div>
+</div>
+<p id="no-results" class="no-results">No abayas match your search or filters. Try clearing them.</p>
+</div>
+<div id="size-guide">
+<h2>How to measure yourself</h2>
+<p>Measure yourself with a soft tape and compare your numbers with the size guide on each design's page. If you are between two sizes, choose the larger one.</p>
+<ol>
+<li>Stand straight and relaxed.</li>
+<li>Measure at three points:
+<ul>
+<li>around the fullest part of your bust,</li>
+<li>from your shoulder down to where you want the hem,</li>
+<li>from your shoulder to your wrist for the sleeve.</li>
+</ul>
+</li>
+<li>Compare your numbers with the table.</li>
+</ol>
+</div>
+<div id="next-steps">
+<h2>Need more information?</h2>
+<p>See <a href="faq.html">delivery, returns and care</a>, or <a href="contact.html">contact us</a>.</p>
+</div>
+</div>
+<div id="footer">
+<div id="footer-cols">
+<div>
+<h2>Shop</h2>
+<ul>
+<li><a href="layla-open-abaya.html">Open abayas</a></li>
+<li><a href="classic-closed-abaya.html">Closed abayas</a></li>
+<li><a href="winter-cape-abaya.html">Winter capes</a></li>
+<li><a href="collection.html#size-guide">Size guide</a></li>
+</ul>
+</div>
+<div>
+<h2>Help</h2>
+<ul>
+<li><a href="faq.html">Delivery, returns and care</a></li>
+<li><a href="contact.html">Contact us</a></li>
+<li><a href="about.html">About us</a></li>
+</ul>
+</div>
+<div>
+<h2>Script credits</h2>
+<ul>
+<li>Slideshow adapted from <cite>JavaScript Carousel</cite> by Rahul C., MIT licence, <a href="https://github.com/rahuldotdev/js-carousel">github.com/rahuldotdev/js-carousel</a>, downloaded 10 December 2026.</li>
+<li>Libraries: <a href="https://jquery.com">jQuery</a> and <a href="https://jqueryui.com">jQuery UI</a> (OpenJS Foundation, MIT licence), local copies, downloaded 10 December 2026.</li>
+<li>Postal code check adapted from MDN Web Docs (Mozilla Contributors), public domain (CC0), <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation">Constraint validation guide</a>, retrieved 10 December 2026.</li>
+</ul>
+</div>
+</div>
+<address>Page author: <span class="author-name">Hadil Arisheh</span></address>
+<p>Last modified: <span class="date-modified">10 December 2026</span>. Design ideas inspired by online abaya shops. The star patterns and text are my own. Two scripts are adapted from the credited authors; the FAQ, search, filter, size helper, bag and jQuery scripts were written by Claude (AI assistant) at my request.</p>
+</div>
+</div>
+</body>
+</html>
